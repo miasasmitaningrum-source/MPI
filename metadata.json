@@ -1,0 +1,6 @@
+{
+  "name": "LET'S TALK ABOUT HOBBIES!",
+  "description": "Multimedia Pembelajaran Interaktif (MPI) Bahasa Inggris Kelas 5 SD tentang Hobbies — lengkap dengan audio pelafalan, latihan interaktif, kuis, dan refleksi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
